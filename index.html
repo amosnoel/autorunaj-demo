@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autorunaj demo</title>
+<meta name="claude:search" content="A demo website for an auto parts and lubricants shop in Vlorë, Albania, written in Albanian. Visitors pick vehicle type, make and part to see sample parts and send the request on WhatsApp in one tap. Red and blue brand colours, part categories, brands carried, a section for mechanics and a contact block. Like a small parts store landing page or catalogue site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1220);--ink:light-dark(#121726,#eef1f7);--mut:light-dark(#596075,#a3abbd);--line:light-dark(#e2e5ec,#232b3e);--soft:light-dark(#f2f4f8,#151c2e);--red:#d52b1e;--blue:light-dark(#1f3f91,#4f78e0);--navy:#14295f;--on:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:112%;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.5vw,44px);font-weight:800}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:8px;border:0;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.r{background:var(--red);color:var(--on)}.btn.b{background:var(--blue);color:var(--on)}.btn.o{background:transparent;border:2px solid currentColor}
+section{padding:64px 0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--soft);color:var(--mut);font-size:13px;text-align:center;padding:6px 12px}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:20px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:46px;height:46px;flex:none}
+.logo b{display:block;font-size:22px;font-weight:900;font-stretch:118%;color:var(--blue);letter-spacing:.01em;line-height:1}
+.logo small{display:inline-block;margin-top:4px;background:var(--red);color:#fff;font-size:11px;font-weight:700;padding:2px 6px;border-radius:2px}
+nav.menu{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+nav.menu a{text-decoration:none}nav.menu a:hover{color:var(--red)}
+.top .btn{min-height:44px;padding:0 16px}
+@media(max-width:900px){nav.menu{display:none}.top .btn{margin-left:auto}}
+@media(max-width:420px){.top .btn span{display:none}}
+</style>
+<div class="demo">Demo nga Amos për Autorunaj. Produktet në katalog janë shembuj.</div>
+<header class="top"><div class="wrap">
+<a class="logo" href="#top" aria-label="Autorunaj">
+<svg class="mark" viewBox="0 0 46 46" aria-hidden="true"><rect x="1.5" y="1.5" width="43" height="43" rx="3" fill="none" stroke="#1f3f91" stroke-width="3"/><text x="23" y="33" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-style="italic" font-size="25" fill="#d52b1e" letter-spacing="-1">AR</text></svg>
+<span><b>AUTORUNAJ</b><small>PJESË &amp; LUBRIFIKANTË</small></span></a>
+<nav class="menu"><a href="#katalogu">Katalogu</a><a href="#kategorite">Kategoritë</a><a href="#lubrifikante">Lubrifikantë</a><a href="#servise">Për servise</a><a href="#kontakt">Kontakt</a></nav>
+<a class="btn r" id="waTop" href="https://wa.me/355698700174" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Shkruaj në WhatsApp</span></a>
+</div></header>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:center}
+.hero h1{font-size:clamp(36px,5.6vw,58px);font-weight:900}
+.hero h1 em{font-style:normal;color:#ff5a4e}
+.hero p.l{font-size:18px;color:#c9d3ec;max-width:52ch;margin:18px 0 22px}
+.slog{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.slog span{border:1px solid #3a5291;border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.types{display:flex;flex-wrap:wrap;gap:10px 26px;font-weight:700;font-size:15px;color:#c9d3ec}
+.types span::before{content:"";display:inline-block;width:10px;height:10px;background:var(--red);margin-right:8px;transform:skewX(-15deg)}
+.disc{position:absolute;right:-140px;bottom:-160px;width:520px;opacity:.13;pointer-events:none}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+.finder{background:var(--bg);color:var(--ink);border-radius:14px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative;z-index:1}
+.finder h3{font-size:22px;font-weight:800;margin-bottom:4px}
+.finder>p{margin:0 0 16px;color:var(--mut);font-size:15px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--soft);padding:4px;border-radius:10px;margin-bottom:14px}
+.seg button{min-height:44px;border:0;border-radius:7px;background:transparent;font-weight:700;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fg label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--mut)}
+.fg .full{grid-column:1/-1}
+.fg input,.fg select{min-height:48px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 12px;font-size:16px;color:var(--ink)}
+.finder .act{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.finder .act .btn{flex:1 1 160px}
+</style>
+<section class="hero" id="top">
+<svg class="disc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="none" stroke="#fff" stroke-width="8"/><circle cx="100" cy="100" r="70" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 7"/><circle cx="100" cy="100" r="34" fill="none" stroke="#fff" stroke-width="10"/><g fill="#fff"><circle cx="100" cy="78" r="5"/><circle cx="121" cy="93" r="5"/><circle cx="113" cy="118" r="5"/><circle cx="87" cy="118" r="5"/><circle cx="79" cy="93" r="5"/></g></svg>
+<div class="wrap">
+<div>
+<h1>Pjesë për çdo mjet, <em>që nga 1999.</em></h1>
+<p class="l">Mbi 50,000 artikuj për autovetura, fugona dhe kamiona, në gjendje në Vlorë. Gjeni pjesën këtu dhe na e dërgoni në WhatsApp: ju konfirmojmë çmimin dhe disponueshmërinë menjëherë.</p>
+<div class="slog"><span>Cilësi</span><span>Korrektësi</span><span>Shpejtësi</span></div>
+<div class="types"><span>Autovetura</span><span>Fugona</span><span>Kamiona</span><span>Fuoristrada</span></div>
+</div>
+<form class="finder" id="finder" autocomplete="off">
+<h3>Gjeni pjesën tuaj</h3>
+<p>Zgjidhni mjetin dhe pjesën. Ne ju përgjigjemi në WhatsApp.</p>
+<div class="seg" role="group" aria-label="Lloji i mjetit">
+<button type="button" data-t="Autovetura" aria-pressed="true">Autovetura</button><button type="button" data-t="Fugona" aria-pressed="false">Fugona</button><button type="button" data-t="Kamiona" aria-pressed="false">Kamiona</button>
+</div>
+<div class="fg">
+<label>Marka<select id="fMake"></select></label>
+<label>Modeli<input id="fModel" placeholder="p.sh. Golf 7"></label>
+<label>Viti<input id="fYear" inputmode="numeric" placeholder="p.sh. 2016"></label>
+<label>Motori<input id="fEngine" placeholder="p.sh. 1.6 TDI"></label>
+<label class="full">Pjesa<select id="fCat"></select></label>
+</div>
+<div class="act"><button class="btn b" type="submit">Shiko pjesët</button><a class="btn r" id="fWa" href="#" target="_blank" rel="noopener">Dërgo në WhatsApp</a></div>
+</form>
+</div>
+</section>
+
+<style>
+.stats{background:var(--red);color:#fff;padding:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.stats div{padding:22px 0}
+.stats b{display:block;font-size:clamp(30px,4vw,44px);font-weight:900;font-stretch:118%;line-height:1}
+.stats span{font-size:14px;font-weight:600}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="stats"><div class="wrap">
+<div><b>1999</b><span>në treg në Vlorë</span></div>
+<div><b>50,000+</b><span>artikuj në gjendje</span></div>
+<div><b>3</b><span>lloje mjetesh: vetura, fugona, kamiona</span></div>
+<div><b>Jugu</b><span>furnitor për servise dhe dyqane</span></div>
+</div></div>
+
+<style>
+#katalogu .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}
+#katalogu .head p{margin:6px 0 0;color:var(--mut)}
+.note{font-size:13px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#res{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.p{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.p .ic{width:56px;height:56px;border-radius:10px;background:var(--soft);display:grid;place-items:center;color:var(--blue)}
+.p .br{font-size:13px;font-weight:800;color:var(--red);letter-spacing:.02em}
+.p h3{font-size:18px;font-weight:700;font-stretch:100%;line-height:1.25}
+.p .fit{font-size:14px;color:var(--mut)}
+.p code{font-size:13px;background:var(--soft);padding:2px 6px;border-radius:4px;align-self:flex-start}
+.p .st{font-size:13px;font-weight:700;color:light-dark(#0f7a3a,#4cd08a)}
+.p .btn{margin-top:auto;min-height:44px;font-size:15px}
+.none{grid-column:1/-1;border:2px dashed var(--line);border-radius:12px;padding:26px;text-align:center}
+.none p{margin:0 0 14px;color:var(--mut)}
+</style>
+<section id="katalogu"><div class="wrap">
+<div class="head"><div><h2>Katalogu</h2><p id="resInfo">Pjesë të zgjedhura për Autovetura.</p></div><span class="note">Produktet dhe kodet janë shembuj për demo.</span></div>
+<div class="chips" id="chips"></div>
+<div id="res"></div>
+</div></section>
+
+<style>
+#kategorite{background:var(--soft)}
+#kategorite h2{margin-bottom:22px}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:12px}
+.cat{display:flex;align-items:center;gap:14px;background:var(--bg);border-radius:12px;padding:16px;border:0;text-align:left;cursor:pointer;min-height:76px}
+.cat svg{flex:none;color:var(--red)}
+.cat b{display:block;font-size:17px}
+.cat span{font-size:13px;color:var(--mut)}
+.cat:hover{outline:2px solid var(--blue)}
+</style>
+<section id="kategorite"><div class="wrap">
+<h2>Kategoritë</h2>
+<div class="cats" id="cats"></div>
+</div></section>
+
+<style>
+.brands .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:start}
+.brands p{color:var(--mut);margin:12px 0 0;max-width:46ch}
+.bl{display:flex;flex-wrap:wrap;gap:10px}
+.bl span{font-weight:800;font-stretch:115%;font-size:clamp(20px,2.6vw,28px);padding:10px 18px;border:2px solid var(--line);border-radius:8px}
+.mk{margin-top:26px}
+.mk h3{font-size:15px;font-weight:700;color:var(--mut);margin-bottom:10px;font-stretch:100%}
+.mk .bl span{font-size:16px;font-weight:700;padding:8px 14px;border-width:1px}
+@media(max-width:800px){.brands .wrap{grid-template-columns:1fr}}
+</style>
+<section class="brands"><div class="wrap">
+<div><h2>Prodhuesit që sjellim</h2><p>Pjesë nga prodhues të njohur botërisht, për makinat që qarkullojnë më shumë në Shqipëri.</p></div>
+<div><div class="bl"><span>Mann-Filter</span><span>Bosch</span><span>Brembo</span><span>LuK</span><span>SKF</span></div>
+<div class="mk"><h3>Markat e mjeteve që mbulojmë</h3><div class="bl"><span>Volkswagen</span><span>Audi</span><span>Mercedes-Benz</span><span>BMW</span><span>Ford</span><span>Toyota</span><span>Opel</span><span>Fiat</span><span>Iveco</span><span>MAN</span></div></div></div>
+</div></section>
+
+<style>
+#lubrifikante{background:var(--blue);color:#fff}
+#lubrifikante .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+#lubrifikante p{color:#d6def5;max-width:50ch;margin:14px 0 22px}
+.oils{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.oil{background:rgba(255,255,255,.08);border-radius:12px;padding:18px}
+.oil b{display:block;font-size:20px;font-stretch:112%}
+.oil span{font-size:14px;color:#d6def5}
+#lubrifikante .btn{background:#fff;color:var(--navy)}
+@media(max-width:800px){#lubrifikante .wrap{grid-template-columns:1fr}}
+</style>
+<section id="lubrifikante"><div class="wrap">
+<div><h2>Lubrifikantë për motor, kambio dhe hidraulikë</h2><p>Vajra motori për benzinë dhe naftë, vaj kambio, antifriz dhe yndyrë, në paketim të vogël për veturat dhe në bidona për flota e kamiona.</p>
+<a class="btn" id="waOil" href="#" target="_blank" rel="noopener">Pyet për vajin e duhur</a></div>
+<div class="oils">
+<div class="oil"><b>Vaj motori</b><span>5W-30, 5W-40, 10W-40, 15W-40</span></div>
+<div class="oil"><b>Vaj kambio</b><span>Manuale, automatike, DSG</span></div>
+<div class="oil"><b>Antifriz</b><span>G12, G13, i përzier dhe koncentrat</span></div>
+<div class="oil"><b>Për kamiona</b><span>Bidona 20 L dhe fuçi 208 L</span></div>
+</div>
+</div></section>
+
+<style>
+#servise .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+#servise p{color:var(--mut);max-width:52ch}
+.steps{display:grid;gap:12px}
+.step{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start;border:1px solid var(--line);border-radius:12px;padding:16px}
+.step i{font-style:normal;width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px}
+.step b{display:block;font-size:17px}
+.step span{font-size:15px;color:var(--mut)}
+@media(max-width:800px){#servise .wrap{grid-template-columns:1fr}}
+</style>
+<section id="servise"><div class="wrap">
+<div><h2>Për servise dhe mekanikë</h2><p>Punoni me ne çdo ditë? Hapni llogari servisi: porositni nga telefoni, merrni pjesët shpejt dhe ndiqni blerjet dhe pagesat tuaja në një vend.</p>
+<a class="btn b" id="waB2B" href="#" target="_blank" rel="noopener">Hap llogari servisi</a></div>
+<div class="steps">
+<div class="step"><i>1</i><div><b>Dërgoni kodin ose targën</b><span>Me numër shasie, kod OEM ose foto të pjesës.</span></div></div>
+<div class="step"><i>2</i><div><b>Konfirmojmë gjendjen dhe çmimin</b><span>Shpejt, nga stoku ynë prej mbi 50,000 artikujsh.</span></div></div>
+<div class="step"><i>3</i><div><b>Merrni pjesën</b><span>Në dyqan ose me dërgesë, të regjistruar në llogarinë tuaj.</span></div></div>
+</div>
+</div></section>
+
+<style>
+#kontakt{background:var(--navy);color:#fff}
+#kontakt .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+#kontakt h2{grid-column:1/-1}
+.ct b{display:block;font-size:14px;color:#9fb0d9;font-weight:600;margin-bottom:6px}
+.ct a,.ct p{display:block;font-size:20px;font-weight:700;margin:0 0 4px;text-decoration:none}
+.ct a:hover{color:#ff7a70}
+.ct .btn{margin-top:14px;font-size:16px}
+footer{background:#0b1838;color:#9fb0d9;font-size:14px;padding:22px 0 90px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+</style>
+<section id="kontakt"><div class="wrap">
+<h2>Na gjeni në Vlorë</h2>
+<div class="ct"><b>Adresa</b><p>Rruga Misto Mele</p><p style="font-weight:500;font-size:17px">Vlorë, Shqipëri</p><a class="btn o" href="https://maps.google.com/maps?cid=13849804014746312602" target="_blank" rel="noopener">Hap në Google Maps</a></div>
+<div class="ct"><b>Telefon / WhatsApp</b><a href="tel:+355698700174">069 870 0174</a><a href="tel:+355693238440">069 323 8440</a></div>
+<div class="ct"><b>Email</b><a href="mailto:autorunaj@yahoo.com">autorunaj@yahoo.com</a></div>
+</div></section>
+<footer><div class="wrap"><span>© Autorunaj · Pjesë &amp; Lubrifikantë · Vlorë</span><span>Demo e përgatitur nga Amos. Produktet në katalog janë shembuj.</span></div></footer>
+<a class="fab" id="fab" href="https://wa.me/355698700174" target="_blank" rel="noopener" aria-label="Shkruaj në WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+const WA="355698700174";
+const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const I={
+fr:'<circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 6a14 14 0 0 1 4 8" stroke="currentColor" stroke-width="4" fill="none"/>',
+fi:'<rect x="8" y="6" width="16" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M11 12h10M11 17h10M11 22h10" stroke="currentColor" stroke-width="2"/><rect x="12" y="2" width="8" height="5" rx="1" fill="currentColor"/>',
+am:'<path d="M16 2v6M16 24v6" stroke="currentColor" stroke-width="3"/><path d="M9 8h14M9 24h14" stroke="currentColor" stroke-width="3"/><path d="M11 10l10 3-10 3 10 3-10 3" fill="none" stroke="currentColor" stroke-width="2.5"/>',
+mo:'<rect x="6" y="10" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 10V6h10v4M24 14h4v6h-4M6 16H3" stroke="currentColor" stroke-width="3" fill="none"/>',
+el:'<path d="M18 2L7 18h8l-2 12 12-17h-8z" fill="currentColor"/>',
+ft:'<rect x="5" y="6" width="22" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 6v20M16 6v20M22 6v20" stroke="currentColor" stroke-width="2"/>',
+nd:'<path d="M4 12c6-6 14-6 20 0v8c-6 6-14 6-20 0z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 12l4-2M26 16h4M26 20l4 2" stroke="currentColor" stroke-width="2.5"/>',
+fe:'<circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="4" fill="currentColor"/><path d="M16 3v9M16 20v9M3 16h9M20 16h9" stroke="currentColor" stroke-width="2.5"/>',
+va:'<path d="M10 4h8l2 4h4v20H8V8h2z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 13c-3 4-3 6 0 8 3-2 3-4 0-8z" fill="currentColor"/>'
+};
+const CATS=[["fr","Frena","Disqe, ferrota, kaliper"],["fi","Filtra","Vaji, ajri, karburanti, kabine"],["am","Amortizatorë & pezulimi","Amortizatorë, krahë, kuzhineta"],["fe","Friksion & transmision","Kit friksioni, volant"],["mo","Motor & rripa","Rripa, pompa uji, guarnicione"],["el","Elektrike","Bateri, kandela, alternator"],["ft","Ftohje","Radiatorë, termostat"],["nd","Ndriçim","Fenerë, llamba"],["va","Vajra & lubrifikantë","Motor, kambio, antifriz"]];
+const MAKES=["Volkswagen","Audi","Mercedes-Benz","BMW","Ford","Toyota","Opel","Fiat","Iveco","MAN"];
+// sample catalogue for the demo
+const P=[
+["fr","Brembo","Disqe frenash përpara (çift)","09.A428.11",["Volkswagen","Audi"],["Autovetura"]],
+["fr","Brembo","Ferrota përpara","P 85 112",["Volkswagen","Audi"],["Autovetura"]],
+["fr","Bosch","Ferrota pas","0 986 494 595",["Mercedes-Benz","BMW"],["Autovetura"]],
+["fr","Brembo","Disqe frenash për furgon","09.B436.10",["Mercedes-Benz","Ford","Iveco"],["Fugona"]],
+["fr","Bosch","Ferrota për kamion","0 986 TB2 900",["MAN","Iveco","Mercedes-Benz"],["Kamiona"]],
+["fi","Mann-Filter","Filtër vaji","HU 7008 z",["Volkswagen","Audi"],["Autovetura"]],
+["fi","Mann-Filter","Filtër ajri","C 27 009",["Mercedes-Benz","BMW"],["Autovetura"]],
+["fi","Mann-Filter","Filtër karburanti","WK 820/17",["Volkswagen","Audi","Ford"],["Autovetura","Fugona"]],
+["fi","Mann-Filter","Filtër kabine me karbon","CUK 2939",["Toyota","Opel","Fiat"],["Autovetura"]],
+["fi","Mann-Filter","Filtër vaji për kamion","W 11 102/36",["MAN","Iveco","Mercedes-Benz"],["Kamiona"]],
+["fe","LuK","Kit friksioni","624 3410 00",["Volkswagen","Audi","Opel"],["Autovetura"]],
+["fe","LuK","Volant me dy masa","415 0526 10",["Ford","Mercedes-Benz"],["Fugona"]],
+["fe","LuK","Kit friksioni për kamion","643 3520 00",["MAN","Iveco"],["Kamiona"]],
+["am","SKF","Kit kuzhinetash rrote","VKBA 3643",["Volkswagen","Audi","Fiat"],["Autovetura"]],
+["am","SKF","Kuzhinetë rrote për furgon","VKBA 6562",["Ford","Iveco","Mercedes-Benz"],["Fugona"]],
+["am","SKF","Kit suporti amortizatori","VKDA 35112",["Toyota","Opel","Ford"],["Autovetura"]],
+["mo","SKF","Kit rripi me pompë uji","VKMC 01148",["Volkswagen","Audi"],["Autovetura"]],
+["mo","SKF","Rrip shërbimi","VKMV 6PK1873",["Mercedes-Benz","BMW","Ford"],["Autovetura","Fugona"]],
+["el","Bosch","Bateri S5 74Ah","0 092 S50 070",MAKES.slice(0,8),["Autovetura"]],
+["el","Bosch","Bateri T3 180Ah","0 092 T30 800",["MAN","Iveco","Mercedes-Benz"],["Kamiona"]],
+["el","Bosch","Kandela me iridium","0 242 236 562",["Volkswagen","Opel","Toyota","Fiat"],["Autovetura"]],
+["ft","Cilësi OE","Radiator motori","1 987 112 100",["Volkswagen","Audi","Ford"],["Autovetura","Fugona"]],
+["nd","Bosch","Llambë H7 Plus 90","1 987 302 079",MAKES,["Autovetura","Fugona","Kamiona"]],
+["va","Lubrifikant","Vaj motori 5W-30, 5 L","Long Life",MAKES.slice(0,8),["Autovetura","Fugona"]],
+["va","Lubrifikant","Vaj motori 15W-40, 20 L","Heavy Duty",["MAN","Iveco","Mercedes-Benz","Ford"],["Kamiona","Fugona"]]
+];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let type="Autovetura",cat="";
+const ic=k=>`<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">${I[k]}</svg>`;
+$("fMake").innerHTML='<option value="">Të gjitha markat</option>'+MAKES.map(m=>`<option>${m}</option>`).join("");
+$("fCat").innerHTML='<option value="">Të gjitha pjesët</option>'+CATS.map(c=>`<option value="${c[0]}">${c[1]}</option>`).join("");
+$("chips").innerHTML=[["","Të gjitha"],...CATS.map(c=>[c[0],c[1]])].map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k===cat}">${n}</button>`).join("");
+$("cats").innerHTML=CATS.map(c=>`<button class="cat" type="button" data-k="${c[0]}">${ic(c[0])}<div><b>${c[1]}</b><span>${c[2]}</span></div></button>`).join("");
+const car=()=>[$("fMake").value,$("fModel").value.trim(),$("fYear").value.trim(),$("fEngine").value.trim()].filter(Boolean).join(" ");
+const catName=k=>(CATS.find(c=>c[0]===k)||[,""])[1];
+const reqText=part=>{const c=car();return `Përshëndetje Autorunaj! Kërkoj ${part||catName(cat)||"një pjesë"}${c?" për "+c:""} (${type.toLowerCase()}). A e keni në gjendje dhe sa kushton?`};
+const render=()=>{
+ const mk=$("fMake").value;
+ const r=P.filter(p=>p[5].includes(type)&&(!cat||p[0]===cat)&&(!mk||p[4].includes(mk)));
+ $("resInfo").textContent=`${r.length} pjesë${cat?" · "+catName(cat):""} për ${type}${mk?" · "+mk:""}${car()&&car()!==mk?" · "+car():""}.`;
+ $("res").innerHTML=r.map(p=>`<article class="p"><div class="ic">${ic(p[0])}</div><span class="br">${p[1].toUpperCase()}</span><h3>${p[2]}</h3><code>${p[3]}</code><span class="fit">Për: ${p[4].slice(0,4).join(", ")}${p[4].length>4?" e të tjera":""}</span><span class="st">● Në gjendje</span><a class="btn r" target="_blank" rel="noopener" href="${esc(wa(reqText(p[2]+" "+p[1]+" (kodi "+p[3]+")")))}">Kërko çmimin</a></article>`).join("")
+ +(r.length?"":`<div class="none"><p>Nuk e gjeni në listë? Kemi mbi 50,000 artikuj në dyqan.</p><a class="btn r" target="_blank" rel="noopener" href="${esc(wa(reqText()))}">Na shkruani në WhatsApp</a></div>`);
+ $("fWa").href=wa(reqText());
+ document.querySelectorAll("#chips button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===cat));
+ $("fCat").value=cat;
+};
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{type=b.dataset.t;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()}));
+["fMake","fModel","fYear","fEngine"].forEach(i=>$(i).addEventListener("input",render));
+$("fCat").addEventListener("change",e=>{cat=e.target.value;render()});
+$("finder").addEventListener("submit",e=>{e.preventDefault();render();$("katalogu").scrollIntoView()});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.k;render()}});
+$("cats").addEventListener("click",e=>{const b=e.target.closest(".cat");if(b){cat=b.dataset.k;render();$("katalogu").scrollIntoView()}});
+$("waOil").href=wa("Përshëndetje Autorunaj! Dua të di cili vaj i përshtatet makinës sime: ");
+$("waB2B").href=wa("Përshëndetje Autorunaj! Kam servis dhe dua të hap një llogari servisi. Emri i servisit: ");
+render();
+}
+</script>
+</body>
+</html>
